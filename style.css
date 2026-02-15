@@ -1,0 +1,111 @@
+* {
+  font-family: "Alegreya Sans", sans-serif;
+  background-color: black;
+  color: white;
+  box-sizing: border-box;
+}
+.container {
+  width: 90%;
+  margin: 0px auto;
+}
+a {
+  text-decoration: none;
+}
+.image {
+  width: 200px;
+  border-radius: 100px;
+}
+.profile_container {
+  display: flex;
+}
+.last_name {
+  font-size: 50px;
+  color: #ff7613;
+}
+.title_job {
+  font-weight: bold;
+}
+.content_profile {
+  margin-left: 10px;
+}
+.desc_profile {
+  width: 70%;
+}
+.cv_download {
+  border: 2px solid #ff7613;
+  padding: 5px;
+  width: 100px;
+  border-radius: 5px;
+  display: block;
+  background-color: #ff7613;
+  color: white;
+}
+.cv_download:hover {
+  border: 2px solid #ff7613;
+  padding: 5px;
+  border-radius: 5px;
+  border-radius: 5px;
+  transform: translate(3px, 3px);
+  background-color: transparent;
+}
+.cv_download:active {
+  background-color: gray;
+  color: #ff7613;
+}
+h2 {
+  color: #ff7613;
+}
+.educ_title,
+.cert_title,
+.contact_title,
+h6 {
+  display: block;
+  font-size: 1.5em;
+  margin-block-start: 0.83em;
+  margin-block-end: 0.83em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+  color: #ff7613;
+}
+.deust,
+.enset,
+.ccna,
+.pre {
+  font-weight: bold;
+}
+.gmail {
+  display: block;
+}
+.social_media i:hover {
+  color: #ff7613;
+}
+.flex_1,
+.flex_2 {
+  display: flex;
+}
+#phone,
+#company_name,
+#mail,
+#message {
+  border: 1px solid #ff7613;
+  border-radius: 8px;
+  padding: 5px 10px;
+  width: 300px;
+}
+#submit {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 5px 10px;
+  background-color: #ff7613;
+  margin-bottom: 50px;
+}
+#submit:hover {
+  border: 1px solid #ff7613;
+  background-color: transparent;
+}
+.section_1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
